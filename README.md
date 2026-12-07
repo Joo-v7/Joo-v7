@@ -6,13 +6,13 @@
 
 [![Resume][resume-badge]][resume] [![Dev Archive][notion-badge]][notion] [![Email][email-badge]][email]
 
-
+<br>
 
 ## 🛠 Tech Stack
 
 `Java` `Spring` `JavaScript` `React` `PostgreSQL` `Docker`
 
-
+<br>
 
 ## 💼 Experience
 
@@ -24,7 +24,7 @@
 | [조선대학교 RISE 통합 성과관리시스템](https://app.notion.com/p/RISE-2f6f15337c4d80289b0ae52de7f9ef4f) | 유지보수 | 2026.01 ~ 진행 중 |
 | [조선대학교 RISE 통합 성과관리시스템](https://app.notion.com/p/RISE-2f6f15337c4d80289b0ae52de7f9ef4f) | 구축 | 2025.10 ~ 2026.01 |
 
-
+<br>
 
 ## 🚀 Personal Project
 
