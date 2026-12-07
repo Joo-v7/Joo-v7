@@ -8,24 +8,17 @@
 
 [![Resume][resume-badge]][resume] [![Dev Archive][notion-badge]][notion] [![Email][email-badge]][email]
 
-[resume]: https://docs.google.com/document/d/1jgucYlwKmF4njFdmOUb0AwbQUVbS2p8ScNq3gKc6138/edit?usp=sharing
-[notion]: https://app.notion.com/p/2d9f15337c4d80a48fd5c83dde90db4e
-[email]: mailto:helloworld.v7@gmail.com
+<br>
 
-[resume-badge]: https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white
-[notion-badge]: https://img.shields.io/badge/Dev%20Archive-000000?style=for-the-badge&logo=notion&logoColor=white
-[email-badge]: https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white
+## 🛠 Tech Stack
 
-</div>
+`Java` `Spring` `JavaScript` `React` `PostgreSQL` `Docker`
 
 <br>
 
 ## 💼 Experience
 
-**가민정보시스템** | `2025.10 ~ 현재`<br>
-`Java` `Spring` `JavaScript`
-
-<br>
+**가민정보시스템** | `2025.10 ~ 현재`
 
 | 프로젝트 | 구분 | 기간 |
 | :-: | :-: | :-: |
@@ -37,6 +30,16 @@
 
 ## 🚀 Personal Project
 
-**[AlgoSteady](https://github.com/Joo-v7/algosteady)**<br>
-자료구조·알고리즘을 직접 구현하며 반복 학습하는 웹 서비스<br>
-`React` `Spring Boot` `PostgreSQL` `Docker`
+| 프로젝트 | 설명 | 바로가기 |
+| :-: | :-- | :-: |
+| [AlgoSteady](https://github.com/Joo-v7/algosteady) | 자료구조·알고리즘을 직접 구현하며 반복 학습하는 웹 서비스 | - |
+
+</div>
+
+[resume]: https://docs.google.com/document/d/1jgucYlwKmF4njFdmOUb0AwbQUVbS2p8ScNq3gKc6138/edit?usp=sharing
+[notion]: https://app.notion.com/p/2d9f15337c4d80a48fd5c83dde90db4e
+[email]: mailto:helloworld.v7@gmail.com
+
+[resume-badge]: https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white
+[notion-badge]: https://img.shields.io/badge/Dev%20Archive-000000?style=for-the-badge&logo=notion&logoColor=white
+[email-badge]: https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white
