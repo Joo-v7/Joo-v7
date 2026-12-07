@@ -8,13 +8,13 @@
 
 <br>
 
-## 🛠 Tech Stack
+## 🛠 기술 스택
 
 `Java` `Spring` `JavaScript` `React` `PostgreSQL` `Docker`
 
 <br>
 
-## 💼 Experience
+## 💼 경력
 
 **가민정보시스템** | `2025.10 ~ 현재`
 
@@ -26,7 +26,7 @@
 
 <br>
 
-## 🚀 Personal Project
+## 🚀 개인 프로젝트
 
 | 프로젝트 | 설명 | 바로가기 |
 | :-: | :-: | :-: |
