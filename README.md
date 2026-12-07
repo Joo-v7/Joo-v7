@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi there 👋
+# 안녕하세요, 김주혁입니다 👋
 
-**해결 과정의 맥락을 기록하며 더 나은 선택을 고민하는 웹 개발자 김주혁입니다.**
+**해결 과정의 맥락을 기록으로 남겨 더 나은 선택을 고민하는 웹 개발자입니다.**
 
 [![Resume][resume-badge]][resume] [![Dev Archive][notion-badge]][notion] [![Email][email-badge]][email]
 
