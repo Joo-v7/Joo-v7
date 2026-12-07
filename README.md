@@ -22,7 +22,7 @@
 | :-: | :-: | :-: |
 | [대신대학교 차세대 학사지원시스템](https://app.notion.com/p/36ff15337c4d80a68d09ef8c3e2c112e) | 구축 | 2026.05 ~ 진행 중 |
 | [조선대학교 RISE 통합 성과관리시스템](https://app.notion.com/p/RISE-2f6f15337c4d80289b0ae52de7f9ef4f) | 유지보수 | 2026.01 ~ 진행 중 |
-| [조선대학교 RISE 통합 성과관리시스템](https://app.notion.com/p/RISE-2f6f15337c4d80289b0ae52de7f9ef4f) | 구축 | 2025.10 ~ 2026.01 |
+| [조선대학교 RISE 통합 성과관리시스템](https://app.notion.com/p/RISE-2f6f15337c4d80289b0ae52de7f9ef4f) | 구축 | 2025.11 ~ 2026.01 |
 
 <br>
 
