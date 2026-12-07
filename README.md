@@ -1,27 +1,21 @@
 ## **👋 Hi there!**
-```java
-System.out.println("Hello, World! Software Engineer 김주혁입니다.");
-```
 
-</br>
+해결 과정의 맥락을 기록으로 남겨 더 나은 선택을 고민하는 웹 개발자 김주혁입니다.
 
-## **💁🏻 About Me**
+<br/>
+
+## **🔗 Links**
+
 <a href="https://docs.google.com/document/d/1jgucYlwKmF4njFdmOUb0AwbQUVbS2p8ScNq3gKc6138/edit?usp=sharing">
-    <img src="https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=notion&logoColor=white" style="border-radius:10px">
+    <img src="https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=notion&logoColor=white">
 </a>
-</br>
+<a href="https://app.notion.com/p/2d9f15337c4d80a48fd5c83dde90db4e">
+    <img src="https://img.shields.io/badge/Dev%20Archive-000000?style=for-the-badge&logo=notion&logoColor=white">
+</a>
 <a href="https://lightningtech.tistory.com/">
-    <img src="https://img.shields.io/badge/Blog-eb531f?style=for-the-badge&logo=tistory&logoColor=black" style="border-radius:10px">
+    <img src="https://img.shields.io/badge/Blog-eb531f?style=for-the-badge&logo=tistory&logoColor=black">
 </a>
 
-</br>
+<br/>
 
-## **⚒️ Skills**
-- Java
-- EgovFramework, JSP, JavaScript
-- Spring Framework, Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Spring Gateway, Spring Eureka
-- ORACLE, MySQL/MSSQL, MyBatis, H2, Redis
-- Nginx, Apache Tomcat
-- Junit 5, AssertJ, Mockito
-- Linux
-- Git, Notion
+📧 **Email:** [rlawngur145@naver.com](mailto:rlawngur145@naver.com)
