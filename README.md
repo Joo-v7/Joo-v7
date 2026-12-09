@@ -10,7 +10,7 @@
 
 ## 🛠 기술 스택
 
-`Java` `Spring` `JavaScript` `React` `PostgreSQL` `Docker`
+`Java` `Spring` `Oracle` `MySQL` `JavaScript` `React` `Docker`
 
 <br>
 
