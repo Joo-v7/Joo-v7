@@ -30,7 +30,7 @@
 
 | 프로젝트 | 설명 | 바로가기 |
 | :-: | :-: | :-: |
-| [AlgoSteady](https://github.com/Joo-v7/algosteady) | 자료구조·알고리즘을 직접 구현하며 반복 학습하는 웹 서비스 | [algosteady.joo-server.duckdns.org](https://algosteady.joo-server.duckdns.org) |
+| [AlgoSteady](https://github.com/Joo-v7/algosteady) | 자료구조와 알고리즘을 직접 구현하고 채점받는 학습 웹 서비스 | [algosteady.joo-server.duckdns.org](https://algosteady.joo-server.duckdns.org) |
 
 </div>
 
